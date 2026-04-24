@@ -1,7 +1,7 @@
 1. The Core (The Engine)
 The Core is the brain of the operation, agnostic of where data comes from, focusing entirely on processing and optimization.
 
-Backend Framework: Nest.js with TypeORM & Postgres.
+Backend Framework: Nest.js with Drizzle ORM & Postgres.
 Optimization Engine: * FastAPI Service: Acts as a bridge to Python-based logic.
 Python Microservice: Leverages Google OR-Tools (CP-SAT) for solving complex constraint satisfaction problems (e.g., timetable generation).
 Auth & Sessions: * Better Auth: Plugin-based framework handling OAuth and Password Resets.

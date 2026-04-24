@@ -5,8 +5,8 @@ Frontend (Default)
 Next.js, Shadcn, Tailwind CSS
 SSR support, component library consistency, rapid UI development
 Backend API
-NestJS, TypeORM
-Modular architecture, TypeScript type safety, ORM abstraction
+NestJS, Drizzle ORM
+Modular architecture, TypeScript type safety, high-performance ORM with the best of both worlds
 Scheduling Solver
 Python, FastAPI, Google OR-Tools (CP-SAT)
 CP-SAT is industry-standard for constraint programming; FastAPI for lightweight HTTP service

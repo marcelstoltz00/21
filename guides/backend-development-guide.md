@@ -64,7 +64,7 @@ The goal is for the PR review to be mostly:
 ### Core Backend Stack
 
 - `NestJS` is the default framework for the main backend API
-- `TypeORM` is used for data access and database modeling
+- `Drizzle ORM` is used for data access and database modeling, combining the best of TypeORM and Prisma for high performance
 - `PostgreSQL` is the primary database
 - `Redis` is used for session and cache-related workloads
 - `BullMQ` is used for background jobs such as PDF parsing
@@ -98,7 +98,7 @@ The goal is for the PR review to be mostly:
 - Keep PRs focused and easy to review
 - Treat Swagger as part of the feature, not as an afterthought
 - Keep NestJS modules and service boundaries clear
-- Keep TypeORM entities and migrations aligned with the actual data model
+- Keep Drizzle schemas and migrations aligned with the actual data model
 - Be explicit about whether logic belongs in the main API or the solver service
 - Use Redis and BullMQ only when asynchronous work or low-latency state is justified
 - Validate business logic with realistic test cases
